@@ -12,7 +12,7 @@ const PORT = process.env.PORT || 3000;
 app.use(express.static(path.join(__dirname, "../public")));
 
 app.get("/api", (req: Request, res: Response<HelloResponse>) => {
-  res.json({ message: "Hello, World!" });
+  res.json({ message: "Hello!" });
 });
 
 app.listen(PORT, () => {
