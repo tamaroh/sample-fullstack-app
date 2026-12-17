@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "nodenext",
+    "rootDir": "src", // 変換する TS ファイルの場所
+    "outDir": "dist", // 変換した JS ファイルの出力先
+    "types": ["node"], // process や __dirname の型を使う
+    "strict": true, // 型を厳しくチェックする
+    "skipLibCheck": true
+  },
+  "include": ["src"] // src の中だけを対象にする
+}
